@@ -3,7 +3,7 @@ class RuManHua extends ComicSource {
     key = "rumanhua_fixed_v15"
     version = "1.2.8"
     minAppVersion = "1.0.0"
-    url = ""
+    url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/rumanhua_fixed_v16.js"
 
     settings = {
         image_quality: {

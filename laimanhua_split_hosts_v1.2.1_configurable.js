@@ -8,7 +8,7 @@ class LaiManHua extends ComicSource {
     version = "1.2.2";
 
     minAppVersion = "1.0.0";
-    url = "";
+    url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/laimanhua_split_hosts_v1.2.1_configurable.js";
 
     SEARCH_HOST = "https://m.laimanhua88.com";
     BROWSE_HOST = "https://m.laimanhua88.com";

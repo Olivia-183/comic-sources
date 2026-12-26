@@ -11,7 +11,7 @@ class MojoinV2 extends ComicSource {
   key = "mojoin_v2";
   version = "1.0.7";
   minAppVersion = "1.0.0";
-  url = "";
+  url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/mojoin_fixed_v107.js";
 
   baseUrl = "https://mojoin.com";
   apiBase = "https://mojoin-api.com/comics";

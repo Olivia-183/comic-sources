@@ -9,7 +9,7 @@ class SoraRawSource extends ComicSource {
 
     minAppVersion = "1.6.0"
 
-    url = ""
+    url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/soraraw.js"
 
     settings = {
         domain: {

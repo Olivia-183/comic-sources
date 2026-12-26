@@ -16,7 +16,7 @@ class XiangJiaoManHua extends ComicSource {
     key = "manhuauo_banana_v2"
     version = "1.0.3"
     minAppVersion = "1.0.0"
-    url = ""
+    url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/manhuauo_fixed_v2.js"
 
     baseUrl = "https://www.manhuauo.com"
 

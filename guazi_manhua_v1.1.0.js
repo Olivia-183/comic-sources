@@ -4,7 +4,7 @@ class GuaziManhua extends ComicSource {
     key = "guazimanhua"
     version = "1.0.4"
     minAppVersion = "1.0.0"
-    url = ""
+    url = "https://raw.githubusercontent.com/Olivia-183/comic-sources/main/guazi_manhua_v1.1.0.js"
 
     get baseUrl() {
         return "https://www.guazimanhua.com"
